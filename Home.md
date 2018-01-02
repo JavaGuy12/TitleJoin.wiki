@@ -1,4 +1,6 @@
-Welcome to the TitleJoin wiki! This Wiki will be quite simple, as TitleJoin has no commands or permissions.
+Welcome to the TitleJoin wiki! This Wiki will be quite simple, as TitleJoin has no commands or permissions. 
+
+#IF YOU HAVE ANY ISSUES, VISIT THE [ISSUE TRACKER](https://github.com/JavaGuy12/TitleJoin/issues)
 
 **CONFIG:**
 TitleJoin will provide you with a default config. You can edit this, jut note that for the changes to take affect, you must reload the server. There are two placeholders in the config: _%player%_ for the player's name, and _%online%_ for the number of players online. You may use color codes (i.e. &e, &c, &4).
